@@ -1,65 +1,43 @@
-### Hi there 👋
-[![An image of @shubhamm33's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/shubhamm33)](https://holopin.io/@shubhamm33)
+### Hi, I'm Shubhamm 👋
 
-<span>Tech Stack</span>
+**Senior Full-Stack & AI Engineer** · Mumbai, India · open to remote roles (US & EU time zones)
 
-<div style="display:flex;" align="center">
-  <span>
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/192108372-f71d70ac-7ae6-4c0d-8395-51d8870c2ef0.png">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/192108374-8da61ba1-99ec-41d7-80b8-fb2f7c0a4948.png"> 
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/192108376-c675d39b-90f6-4073-bde6-5a9291644657.png"> 
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/192108375-268c35e6-ab26-44b2-88bf-e3121a4e5083.png"> 
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/192107858-fe19f043-c502-4009-8c47-476fc89718ad.png"> 
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/192107854-765620d7-f909-4953-a6da-36e1ef69eea6.png"> 
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/192108891-d86b6220-e232-423a-bf5f-90903e6887c3.png"> 
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/192109061-e138ca71-337c-4019-8d42-4792fdaa7128.png">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/183914128-3fc88b4a-4ac1-40e6-9443-9a30182379b7.png">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/192158954-f88b5814-d510-4564-b285-dff7d6400dad.png"> 
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/183898674-75a4a1b1-f960-4ea9-abcb-637170a00a75.png">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/192158956-48192682-23d5-4bfc-9dfb-6511ade346bc.png"> 
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/183898054-b3d693d4-dafb-4808-a509-bab54cf5de34.png">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/202896760-337261ed-ee92-4979-84c4-d4b829c7355d.png">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/189716855-2c69ca7a-5149-4647-936d-780610911353.png">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/189715289-df3ee512-6eca-463f-a0f4-c10d94a06b2f.png">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/189716630-fe6c084c-6c66-43af-aa49-64c8aea4a5c2.png">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/117447155-6a868a00-af3d-11eb-9cfe-245df15c9f3f.png">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/183897015-94a058a6-b86e-4e42-a37f-bf92061753e5.png">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/121401671-49102800-c959-11eb-9f6f-74d49a5e1774.png">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/183568594-85e280a7-0d7e-4d1a-9028-c8c2209e073c.png">
-      <img height="50" src="https://github.com/marwin1991/profile-technology-icons/assets/136815194/5f8c622c-c217-4649-b0a9-7e0ee24bd704">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/183423507-c056a6f9-1ba8-4312-a350-19bcbc5a8697.png">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/183423775-2276e25d-d43d-4e58-890b-edbc88e915f7.png">
-      <img height="50" src="https://github.com/marwin1991/profile-technology-icons/assets/62091613/9bf5650b-e534-4eae-8a26-8379d076f3b4">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/183896128-ec99105a-ec1a-4d85-b08b-1aa1620b2046.png">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/182884894-d3fa6ee0-f2b4-4960-9961-64740f533f2a.png">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/182884177-d48a8579-2cd0-447a-b9a6-ffc7cb02560e.png">
-      <img height="50" src="https://github.com/marwin1991/profile-technology-icons/assets/136815194/82df4543-236b-4e45-9604-5434e3faab17">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/117207330-263ba280-adf4-11eb-9b97-0ac5b40bc3be.png">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/183345125-9a7cd2e6-6ad6-436f-8490-44c903bef84c.png">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/183896132-54262f2e-6d98-41e3-8888-e40ab5a17326.png">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/184103699-d1b83c07-2d83-4d99-9a1e-83bd89e08117.png">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/186884150-05e9ff6d-340e-4802-9533-2c3f02363ee3.png">
-      <img height="50" src="https://user-images.githubusercontent.com/25181517/186884153-99edc188-e4aa-4c84-91b0-e2df260ebc33.png"> 
-  </span>
-  
-</div>
+I build web, IoT and LLM products end to end, from the first commit to production on AWS or custom VPS. For the last few years I've worked as the sole or lead engineer on contract projects for clients in the US and Europe, covering architecture, backend, frontend, CI/CD and deployments.
 
+Most of my work is in **Python (FastAPI, Flask)**, **Next.js / TypeScript** and **AWS**, plus RAG and agent work with **LangChain, LangGraph, AWS Bedrock and pgvector**.
 
-<!--
-**Shubhamm33/shubhamm33** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-TechStack:
+#### 🛠️ Recent work
 
-<img height="50" src="https://user-images.githubusercontent.com/25181517/192107854-765620d7-f909-4953-a6da-36e1ef69eea6.png">
+Client code is private, so the links below go to the live products.
 
-Here are some ideas to get you started:
+| Product | What it is | Stack |
+|---|---|---|
+| [BodyMindSpiritDirectory](https://bodymindspiritdirectory.org) | Directory and booking platform for holistic wellness practitioners (500+ users). Includes an AI receptionist that practitioners can embed on their own sites. | FastAPI, Next.js, PostgreSQL (RDS), S3, EC2, ECR, Nginx, Clerk, AWS Bedrock + pgvector, GitHub Actions |
+| [Sensitii](https://sensitii.com) | Real-time dashboard for wireless IoT sensors in commercial kitchens and restaurants | Next.js, Supabase (Postgres, Auth, Edge Functions, Realtime), Vercel, Resend |
+| [Menuhelden](https://www.menuhelden.be) | Live digital menu screens on Raspberry Pi devices, used by 25+ restaurants and cafés in Belgium | Flask, Next.js, WebSockets, Redis, Auth0, Docker Compose, AWS (EC2, S3, RDS, DynamoDB) |
+| [Logiclinks](https://logiclinks.io) | Full-stack web app for a US loan and mortgage startup, built with AI-assisted development (Claude Code) | Next.js, TypeScript, Terraform, AWS (EventBridge, Lambda, S3, SSM), GitHub Actions |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Before that, I spent 2022–2024 at AlgoBeacon Technologies building algorithmic trading platforms in Python: multi-broker bulk orders, live market data, P&L and risk controls.
+
+#### 🤖 AI side projects
+
+- **Medical assistant chatbot:** a local RAG chatbot built with Ollama, FastAPI, Next.js and Auth0, running in Docker Compose.
+- **LLM agents:** agents built with LangChain and LangGraph, running on local Ollama models or OpenAI models.
+- **Document Q&A:** RAG over uploaded documents, with ChromaDB for embeddings.
+- **n8n workflows:** automations that connect external services through webhooks and HTTP requests.
+
+#### 🧰 Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,ts,fastapi,flask,nextjs,react,tailwind,postgres,mysql,mongodb,redis&perline=11" alt="Python, TypeScript, FastAPI, Flask, Next.js, React, Tailwind, PostgreSQL, MySQL, MongoDB, Redis" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=aws,terraform,docker,nginx,githubactions,vercel,supabase,raspberrypi,opencv,sklearn,linux&perline=11" alt="AWS, Terraform, Docker, Nginx, GitHub Actions, Vercel, Supabase, Raspberry Pi, OpenCV, scikit-learn, Linux" />
+</p>
+
+**AI / LLM:** LangChain · LangGraph · RAG · AWS Bedrock · pgvector · ChromaDB · Ollama · OpenAI / Claude / Gemini APIs · n8n · Claude Code
+
+#### 📫 Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/shubhamm-mohitte-14ab04220/) · [mohite.shubhu61@gmail.com](mailto:mohite.shubhu61@gmail.com)
