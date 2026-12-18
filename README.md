@@ -23,9 +23,8 @@ Before that, I spent 2022–2024 at AlgoBeacon Technologies building algorithmic
 
 #### 🤖 AI side projects
 
-- **Medical assistant chatbot:** a local RAG chatbot built with Ollama, FastAPI, Next.js and Auth0, running in Docker Compose.
+- **[Medical RAG chatbot](https://github.com/Shubhamm33/Local-Ollama-Rag-Medical-Assistant):** admins upload medical PDFs and users get answers grounded in them, with file and page citations. Local Ollama models, FastAPI, Next.js, PostgreSQL + pgvector, JWT auth with admin/client roles, Docker Compose. Includes a serverless AWS design (Lambda, Bedrock, Aurora Serverless + pgvector).
 - **LLM agents:** agents built with LangChain and LangGraph, running on local Ollama models or OpenAI models.
-- **Document Q&A:** RAG over uploaded documents, with ChromaDB for embeddings.
 - **n8n workflows:** automations that connect external services through webhooks and HTTP requests.
 
 #### 🧰 Tech stack
@@ -40,4 +39,4 @@ Before that, I spent 2022–2024 at AlgoBeacon Technologies building algorithmic
 
 #### 📫 Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/shubhamm-mohitte-14ab04220/) · [mohite.shubhu61@gmail.com](mailto:mohite.shubhu61@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/shubhamm-mohitte/) · [mohite.shubhu61@gmail.com](mailto:mohite.shubhu61@gmail.com)
