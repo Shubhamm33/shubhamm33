@@ -1,6 +1,6 @@
 ### Hi, I'm Shubhamm 👋
 
-**Senior Full-Stack & AI Engineer** · Mumbai, India · open to remote roles (US & EU time zones)
+**Senior Full-Stack & AI Engineer** · Mumbai, India · open to remote roles
 
 I build web, IoT and LLM products end to end, from the first commit to production on AWS or custom VPS. For the last few years I've worked as the sole or lead engineer on contract projects for clients in the US and Europe, covering architecture, backend, frontend, CI/CD and deployments.
 
